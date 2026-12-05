@@ -1,5 +1,7 @@
 # Sage & Walnut Modern Bedroom — Interactive 3D ArchViz
 
+> **Live Interactive Demo:** https://sage-walnut-bedroom.vercel.app
+
 An interactive, photorealistic 3D architectural visualization (ArchViz) bedroom experience built with **Three.js** — featuring real-time planar marble floor reflections (`Reflector`), progressive Screen-Space Ambient Occlusion (`SSAOPass`), subtle photographic bloom (`UnrealBloomPass`), sculpted cloth folds, 3D curved botanical leaves, and multi-mode desktop + mobile navigation.
 
 ## Features
