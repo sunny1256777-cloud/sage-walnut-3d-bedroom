@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sage & Walnut Modern Bedroom — 3D ArchViz</title>
+  <link rel="stylesheet" href="styles.css?v=15" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <div id="crosshair" class="hidden"></div>
+  <div id="interact-prompt" class="hidden">
+    <span class="key-badge">E</span>
+    <span id="interact-label">Interact</span>
+  </div>
+
+  <div id="hud-top-left">
+    <div class="brand">SAGE &amp; WALNUT BEDROOM</div>
+    <div id="mode-indicator">👁️ Eye-Level View (Photo 2)</div>
+    <div class="controls-hint" id="controls-hint">
+      <span><b>Drag</b> Orbit</span>
+      <span><b>Scroll</b> Zoom</span>
+      <span><b>Click</b> Fan / Lamps / Drawers</span>
+      <span><b>V</b> Walk</span>
+    </div>
+  </div>
+
+  <div id="top-right-actions">
+    <button id="btn-view-eye" class="action-pill active">👁️ Eye-Level</button>
+    <button id="btn-view-top" class="action-pill secondary">🦅 Top-Down</button>
+    <button id="btn-view-desk" class="action-pill secondary">🖥️ Study Desk</button>
+    <button id="btn-toggle-cam" class="action-pill secondary">🚶 Walk (V)</button>
+  </div>
+
+  <div id="customizer" class="panel collapsed">
+    <div class="panel-header">
+      <span>🎨 Controls &amp; Lighting</span>
+      <button id="btn-close-customizer" title="Close (C)">✕</button>
+    </div>
+    <div class="section">
+      <div class="section-label">Ceiling Fan</div>
+      <div class="chip-row" data-group="fan">
+        <button class="chip" data-val="on">🌀 Fan Spinning</button>
+        <button class="chip active" data-val="off">⏸️ Fan Off</button>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-label">Room Lighting</div>
+      <div class="chip-row" data-group="lighting">
+        <button class="chip active" data-val="warm">✨ Warm Architectural</button>
+        <button class="chip" data-val="day">☀️ Bright Day</button>
+        <button class="chip" data-val="night">🌙 Cozy Night</button>
+      </div>
+    </div>
+  </div>
+
+  <button id="btn-open-customizer">⚙️ Controls (C)</button>
+
+  <!-- Mobile Touch Walk D-Pad (shown in Walk Mode on touch/small screens) -->
+  <div id="touch-walk-pad" class="hidden">
+    <button class="pad-btn" data-key="KeyW">▲</button>
+    <div class="pad-mid">
+      <button class="pad-btn" data-key="KeyA">◀</button>
+      <button class="pad-btn" data-key="Space">⤴</button>
+      <button class="pad-btn" data-key="KeyD">▶</button>
+    </div>
+    <button class="pad-btn" data-key="KeyS">▼</button>
+  </div>
+
+  <script type="module" src="app.js?v=13"></script>
+</body>
+</html>

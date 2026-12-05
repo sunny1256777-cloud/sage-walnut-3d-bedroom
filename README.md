@@ -1,0 +1,33 @@
+# Sage & Walnut Modern Bedroom — Interactive 3D ArchViz
+
+An interactive, photorealistic 3D architectural visualization (ArchViz) bedroom experience built with **Three.js** — featuring real-time planar marble floor reflections (`Reflector`), progressive Screen-Space Ambient Occlusion (`SSAOPass`), subtle photographic bloom (`UnrealBloomPass`), sculpted cloth folds, 3D curved botanical leaves, and multi-mode desktop + mobile navigation.
+
+## Features
+
+- **Multiple Camera Presets:**
+  - **Eye-Level View:** Full room perspective showcasing the recessed cove ceiling tray, sage-green medallion & black 3-blade ceiling fan, warm bedside lamps, and marble floor reflections.
+  - **Top-Down Cutaway View:** Bird's-eye architectural view revealing the complete floor plan, study zone, bed, wardrobe, and outdoor branched window trees.
+  - **Study Desk Close-Up:** Detailed look at the walnut study desk, architect lamp, tablet, open sketchbook, calendar pinboard, floating shelves, and trailing ivy.
+  - **First-Person Walk Mode (`V`):** Walk freely inside the room (`WASD` / on-screen touch pad on mobile), jump (`Space`), and interact with objects (`E` / tap).
+- **Photorealistic Real-Time Rendering:**
+  - Real-time `Reflector` glossy cream marble floor with dark forest-green border inlay.
+  - Progressive post-processing (`SSAOPass` + `UnrealBloomPass`) that kicks in automatically when the camera settles, keeping orbiting/walking smooth at 60 FPS with zero idle GPU drain.
+  - Baked IES ceiling downlight wall washes, warm amber bookcase niches, linen gradient lampshades, 3-part beveled books, and `InstancedMesh` outdoor foliage casting dappled leaf shadows.
+- **Interactive Controls (`C`):**
+  - Toggle ceiling fan spin, bedside lamps, and study desk lamp.
+  - Switch between **Warm Architectural**, **Bright Day**, and **Cozy Night** lighting presets.
+
+## Tech Stack
+
+- **Three.js** (`OrbitControls`, `RoomEnvironment`, `RoundedBoxGeometry`, `Reflector`, `SSAOPass`, `UnrealBloomPass`)
+- **Vanilla HTML5 / CSS3 / ES Modules** (Zero build-step required — runs directly on any static host or Vercel)
+
+## Controls
+
+| Action | Desktop | Mobile / Touch |
+| :--- | :--- | :--- |
+| Rotate / Look | Left-click + Drag | 1-finger Drag |
+| Zoom | Mouse Scroll | 2-finger Pinch |
+| Walk Mode | `V` then `WASD` + `Space` | Tap `Walk` + On-screen Touch Pad |
+| Interact | Click lamp/fan/chair or `E` | Tap lamp/fan/chair |
+| Lighting & Fan | `C` or `Controls` button | Tap `Controls` |
