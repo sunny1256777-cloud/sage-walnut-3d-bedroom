@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sage & Walnut Modern Bedroom — 3D ArchViz</title>
-  <link rel="stylesheet" href="styles.css?v=15" />
+  <link rel="stylesheet" href="styles.css?v=16" />
   <script type="importmap">
     {
       "imports": {
@@ -29,8 +29,9 @@
     <div class="controls-hint" id="controls-hint">
       <span><b>Drag</b> Orbit</span>
       <span><b>Scroll</b> Zoom</span>
-      <span><b>Click</b> Fan / Lamps / Drawers</span>
+      <span><b>Click</b> Fan / Lamps</span>
       <span><b>V</b> Walk</span>
+      <span><b>F</b> Film</span>
     </div>
   </div>
 
@@ -39,6 +40,30 @@
     <button id="btn-view-top" class="action-pill secondary">🦅 Top-Down</button>
     <button id="btn-view-desk" class="action-pill secondary">🖥️ Study Desk</button>
     <button id="btn-toggle-cam" class="action-pill secondary">🚶 Walk (V)</button>
+    <button id="btn-play-film" class="action-pill secondary">🎬 Play Film (F)</button>
+  </div>
+
+  <!-- Cinematic Architectural Film Tour Overlay -->
+  <div id="film-caption" class="hidden letterbox-on" aria-live="polite">
+    <div class="film-vignette"></div>
+    <div class="film-letterbox film-letterbox-top"></div>
+    <div class="film-letterbox film-letterbox-bottom"></div>
+    <div class="film-hud-card">
+      <div class="film-hud-main">
+        <div class="film-meta">
+          <div class="film-eyebrow">SAGE &amp; WALNUT ARCHVIZ · <span id="film-timecode">00:00 / 00:26</span></div>
+          <div id="film-chapter-title">01 · WARM ARCHITECTURAL ENTRY</div>
+          <div id="film-chapter-sub">Porcelain Marble Reflections &amp; Recessed Tray Cove</div>
+        </div>
+        <div class="film-actions">
+          <button id="btn-toggle-letterbox" class="film-chip-btn active" title="Toggle 2.39:1 Letterbox">🎞️ 2.39:1</button>
+          <button id="btn-stop-film" class="film-stop-btn" title="Stop Film (F / Esc)">⏹ Stop</button>
+        </div>
+      </div>
+      <div class="film-progress-track">
+        <div id="film-progress-fill"></div>
+      </div>
+    </div>
   </div>
 
   <div id="customizer" class="panel collapsed">
@@ -76,6 +101,6 @@
     <button class="pad-btn" data-key="KeyS">▼</button>
   </div>
 
-  <script type="module" src="app.js?v=13"></script>
+  <script type="module" src="app.js?v=16"></script>
 </body>
 </html>
